@@ -49,6 +49,7 @@ jobs:
         run: flutter test --machine --coverage > tests.output
 
       - name: SonarQube Scan
+        if: github.actor != 'dependabot[bot]'
         uses: SonarSource/sonarqube-scan-action@v6
         env:
          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
