@@ -44,7 +44,7 @@ dependencies:
   uuid: ^4.7.0
 
   # Supabase dependencies
-  supabase_flutter: ^2.18.5
+  supabase_flutter: ^2.18.6
   supabase_auth_ui: ^0.8.0
 
   flutter_dotenv: ^6.0.2
